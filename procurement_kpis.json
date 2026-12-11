@@ -1,0 +1,332 @@
+{
+  "total_spend_usd": 1528611980.0,
+  "total_spend_millions": 1528.61,
+  "total_po_count": 12500,
+  "total_suppliers": 12,
+  "three_way_match_rate_pct": 85.5,
+  "total_variance_count": 1807,
+  "total_leakage_dollars": 18735013.88,
+  "savings_recovered_dollars": 14613310.83,
+  "category_spend": [
+    {
+      "category": "Clinical CRO & Bioanalytical Testing",
+      "po_count": 1204,
+      "spend": 602635000.0,
+      "avg_order": 500527.41
+    },
+    {
+      "category": "Biologics Drug Substance",
+      "po_count": 2177,
+      "spend": 592286700.0,
+      "avg_order": 272065.55
+    },
+    {
+      "category": "Chromatography Resins & Filtration",
+      "po_count": 1950,
+      "spend": 111233050.0,
+      "avg_order": 57042.59
+    },
+    {
+      "category": "Single-Use Bioreactor Bags",
+      "po_count": 1591,
+      "spend": 86129550.0,
+      "avg_order": 54135.48
+    },
+    {
+      "category": "Cell Culture Media & Reagents",
+      "po_count": 1768,
+      "spend": 59882940.0,
+      "avg_order": 33870.44
+    },
+    {
+      "category": "Sterile Vials & Elastomeric Stoppers",
+      "po_count": 1160,
+      "spend": 48546570.0,
+      "avg_order": 41850.49
+    },
+    {
+      "category": "Indirect Lab Consumables & Spot Purchases",
+      "po_count": 2650,
+      "spend": 27898170.0,
+      "avg_order": 10527.61
+    }
+  ],
+  "match_audit": [
+    {
+      "status": "Exact_Match",
+      "count": 10693,
+      "billed": 1308936710.0,
+      "variance": 0.0
+    },
+    {
+      "status": "Missing_GR",
+      "count": 372,
+      "billed": 41656390.0,
+      "variance": 41656390.0
+    },
+    {
+      "status": "Price_Variance",
+      "count": 890,
+      "billed": 117266303.88,
+      "variance": 11749683.88
+    },
+    {
+      "status": "Quantity_Variance",
+      "count": 545,
+      "billed": 77444210.0,
+      "variance": 6985330.0
+    }
+  ],
+  "supplier_scorecard": [
+    {
+      "id": "SUP-105",
+      "name": "Charles River Laboratories",
+      "tier": "Tier 2 - Specialized",
+      "category": "Preclinical & Bioanalytical Testing",
+      "esg_score": 82.0,
+      "pos": 1204,
+      "spend": 602635000.0,
+      "otif_pct": 80.3,
+      "quality_pct": 98.3,
+      "variance_usd": 4963659.82
+    },
+    {
+      "id": "SUP-101",
+      "name": "Lonza AG",
+      "tier": "Tier 1 - Strategic",
+      "category": "Biologics Drug Substance",
+      "esg_score": 88.5,
+      "pos": 2177,
+      "spend": 592286700.0,
+      "otif_pct": 79.5,
+      "quality_pct": 98.2,
+      "variance_usd": 4239065.83
+    },
+    {
+      "id": "SUP-102",
+      "name": "Cytiva Life Sciences",
+      "tier": "Tier 1 - Strategic",
+      "category": "Chromatography Resins & Filtration",
+      "esg_score": 91.0,
+      "pos": 1950,
+      "spend": 111233050.0,
+      "otif_pct": 79.6,
+      "quality_pct": 98.1,
+      "variance_usd": 845989.69
+    },
+    {
+      "id": "SUP-104",
+      "name": "Sartorius Stedim Biotech",
+      "tier": "Tier 1 - Strategic",
+      "category": "Single-Use Bioreactor Bags",
+      "esg_score": 89.2,
+      "pos": 1591,
+      "spend": 86129550.0,
+      "otif_pct": 80.2,
+      "quality_pct": 98.2,
+      "variance_usd": 655773.91
+    },
+    {
+      "id": "SUP-103",
+      "name": "Thermo Fisher Scientific",
+      "tier": "Tier 1 - Preferred",
+      "category": "Cell Culture Media & Reagents",
+      "esg_score": 84.0,
+      "pos": 1768,
+      "spend": 59882940.0,
+      "otif_pct": 80.4,
+      "quality_pct": 98.4,
+      "variance_usd": 468587.45
+    },
+    {
+      "id": "SUP-106",
+      "name": "West Pharmaceutical Services",
+      "tier": "Tier 1 - Strategic",
+      "category": "Sterile Vials & Elastomeric Stoppers",
+      "esg_score": 93.5,
+      "pos": 1160,
+      "spend": 48546570.0,
+      "otif_pct": 81.2,
+      "quality_pct": 97.9,
+      "variance_usd": 376208.51
+    },
+    {
+      "id": "SUP-107",
+      "name": "Eurofins Scientific",
+      "tier": "Tier 2 - Specialized",
+      "category": "QC Microbiology & Lot Release",
+      "esg_score": 79.5,
+      "pos": 718,
+      "spend": 7474050.0,
+      "otif_pct": 79.5,
+      "quality_pct": 97.9,
+      "variance_usd": 49477.27
+    },
+    {
+      "id": "SUP-108",
+      "name": "Catalent Biologics",
+      "tier": "Tier 1 - Preferred",
+      "category": "Fill-Finish & Sterile Syringes",
+      "esg_score": 77.0,
+      "pos": 600,
+      "spend": 6061240.0,
+      "otif_pct": 80.0,
+      "quality_pct": 97.0,
+      "variance_usd": 30080.32
+    },
+    {
+      "id": "SUP-109",
+      "name": "World Courier (Amerisource)",
+      "tier": "Tier 2 - Logistics",
+      "category": "Cryogenic Cold-Chain Distribution",
+      "esg_score": 86.0,
+      "pos": 504,
+      "spend": 5626470.0,
+      "otif_pct": 80.4,
+      "quality_pct": 98.0,
+      "variance_usd": 52692.54
+    },
+    {
+      "id": "SUP-110",
+      "name": "Apex Life Science Logistics",
+      "tier": "Tier 3 - Regional",
+      "category": "Regional Warehousing & Consumables",
+      "esg_score": 65.0,
+      "pos": 359,
+      "spend": 3753390.0,
+      "otif_pct": 76.3,
+      "quality_pct": 97.8,
+      "variance_usd": 30516.65
+    },
+    {
+      "id": "SUP-112",
+      "name": "BioTech Process Solns",
+      "tier": "Tier 3 - Spot/Maverick",
+      "category": "Ad-hoc Filtration Membranes",
+      "esg_score": 61.0,
+      "pos": 245,
+      "spend": 2662440.0,
+      "otif_pct": 74.7,
+      "quality_pct": 99.2,
+      "variance_usd": 18078.19
+    },
+    {
+      "id": "SUP-111",
+      "name": "Global Lab Reagents Inc",
+      "tier": "Tier 3 - Spot/Maverick",
+      "category": "Spot Chemicals & Glassware",
+      "esg_score": 58.0,
+      "pos": 224,
+      "spend": 2320580.0,
+      "otif_pct": 79.9,
+      "quality_pct": 96.9,
+      "variance_usd": 19553.7
+    }
+  ],
+  "monthly_trend": [
+    {
+      "month": "2025-01",
+      "spend_m": 116.01,
+      "orders": 917,
+      "leakage_k": 1252.9
+    },
+    {
+      "month": "2025-02",
+      "spend_m": 99.01,
+      "orders": 834,
+      "leakage_k": 1193.4
+    },
+    {
+      "month": "2025-03",
+      "spend_m": 111.89,
+      "orders": 906,
+      "leakage_k": 1129.7
+    },
+    {
+      "month": "2025-04",
+      "spend_m": 105.6,
+      "orders": 870,
+      "leakage_k": 1677.1
+    },
+    {
+      "month": "2025-05",
+      "spend_m": 99.35,
+      "orders": 878,
+      "leakage_k": 1261.1
+    },
+    {
+      "month": "2025-06",
+      "spend_m": 107.0,
+      "orders": 858,
+      "leakage_k": 1540.7
+    },
+    {
+      "month": "2025-07",
+      "spend_m": 121.93,
+      "orders": 939,
+      "leakage_k": 1171.8
+    },
+    {
+      "month": "2025-08",
+      "spend_m": 104.61,
+      "orders": 891,
+      "leakage_k": 1403.8
+    },
+    {
+      "month": "2025-09",
+      "spend_m": 114.13,
+      "orders": 901,
+      "leakage_k": 1281.2
+    },
+    {
+      "month": "2025-10",
+      "spend_m": 106.66,
+      "orders": 895,
+      "leakage_k": 1221.5
+    },
+    {
+      "month": "2025-11",
+      "spend_m": 114.35,
+      "orders": 949,
+      "leakage_k": 1704.4
+    },
+    {
+      "month": "2025-12",
+      "spend_m": 124.49,
+      "orders": 937,
+      "leakage_k": 1816.0
+    },
+    {
+      "month": "2026-01",
+      "spend_m": 109.85,
+      "orders": 929,
+      "leakage_k": 1292.3
+    },
+    {
+      "month": "2026-02",
+      "spend_m": 93.75,
+      "orders": 796,
+      "leakage_k": 789.0
+    }
+  ],
+  "contract_compliance": [
+    {
+      "status": "Active Master Agreement",
+      "count": 11672,
+      "spend": 1519875570.0,
+      "pct": 99.43
+    },
+    {
+      "status": "Off-Contract (Maverick)",
+      "count": 469,
+      "spend": 4983020.0,
+      "pct": 0.33
+    },
+    {
+      "status": "Under Review",
+      "count": 359,
+      "spend": 3753390.0,
+      "pct": 0.25
+    }
+  ]
+}
