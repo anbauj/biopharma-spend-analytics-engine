@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amgen Global Sourcing &amp; Procurement &mdash; Spend &amp; Supplier Risk Intelligence Hub</title>
+  <title>Biopharma Global Sourcing &amp; Procurement &mdash; Spend &amp; Supplier Risk Intelligence Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -281,17 +281,14 @@
   <!-- Top Header -->
   <header class="top-header">
     <div class="brand-block">
-      <div class="amgen-logo-box">Amgen</div>
+      <div class="amgen-logo-box">GSP</div>
       <div class="header-text">
         <h1>Global Sourcing &amp; Procurement (GSP) &mdash; Spend &amp; Risk Intelligence Hub</h1>
-        <p>Enterprise Biopharma Analytics &bull; 12,500 POs &bull; 3-Way Match &bull; Direct Biologics vs Indirect CRO Spend</p>
+        <p>Enterprise Biopharma Analytics &bull; 12,500 POs &bull; 3-Way Match &bull; Synthetic data &bull; Direct Biologics vs Indirect CRO Spend</p>
       </div>
     </div>
     <div class="header-actions">
       <span class="badge-tag"><i class="fa-solid fa-code-branch"></i> Ingested via SQLite &amp; Python</span>
-      <a href="Daksh_Jain_Resume_Amgen.pdf" download class="btn-resume">
-        <i class="fa-solid fa-file-pdf"></i> View Daksh's Amgen Resume
-      </a>
     </div>
   </header>
 
@@ -301,13 +298,13 @@
     <div class="arch-box">
       <h2><i class="fa-solid fa-microchip"></i> Analytics System Architecture &bull; Built by Daksh Jain (TIET 2027)</h2>
       <p>
-        Architected to mirror Amgen's global procurement operations: ingestion of <strong>12,500 enterprise purchase orders ($1.53 Billion USD spend)</strong> across 12 strategic and specialized biopharma suppliers (Lonza, Cytiva, Thermo Fisher, Sartorius, Catalent). Executes automated 3-way matching across Purchase Orders, Warehouse Goods Receipts, and Invoices to catch contract leakage, price hikes, and quantity discrepancies.
+        Modelled on a large biopharma procurement function, using <strong>synthetic data</strong>: ingestion of <strong>12,500 simulated purchase orders ($1.53 Billion USD spend)</strong> across 12 simulated suppliers (names are illustrative; all figures are generated). Executes automated 3-way matching across Purchase Orders, Warehouse Goods Receipts, and Invoices to catch contract leakage, price hikes, and quantity discrepancies.
       </p>
       <div class="pipeline-steps">
         <div class="step-card">
           <div class="step-num">Step 1: Automated Ingestion</div>
           <div class="step-title">Relational Data Pipeline</div>
-          <div class="step-desc">Ingests multi-source POs, Goods Receipts, and Invoice logs into normalized SQLite database (<code>amgen_procurement.db</code>).</div>
+          <div class="step-desc">Ingests multi-source POs, Goods Receipts, and Invoice logs into normalized SQLite database (<code>procurement.db</code>).</div>
         </div>
         <div class="step-card">
           <div class="step-num">Step 2: 3-Way Reconciliation</div>

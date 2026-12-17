@@ -1,6 +1,6 @@
 """
 Global Biopharma Sourcing & Procurement Data Pipeline & Analytics Engine
-Simulating Amgen Global Sourcing & Procurement (GSP) Spend Operations
+Simulating a Biopharma Global Sourcing & Procurement (GSP) Spend Operations
 Author: Daksh Jain
 """
 
@@ -13,7 +13,7 @@ from datetime import datetime, timedelta
 # Set random seed for reproducibility
 random.seed(42)
 
-DB_PATH = r"C:\Users\admin\.gemini\antigravity\scratch\daksh-jain-resume\amgen_procurement.db"
+DB_PATH = "procurement.db"
 JSON_OUT_PATH = r"C:\Users\admin\.gemini\antigravity\scratch\daksh-jain-resume\procurement_kpis.json"
 
 if os.path.exists(DB_PATH):
@@ -284,7 +284,7 @@ conn.commit()
 
 print(f"Successfully loaded {len(po_records)} Purchase Orders, Goods Receipts & Invoices into SQLite database.")
 
-# 5. Execute Complex SQL Analytics (Simulating Amgen Analytics Pipelines)
+# 5. Execute Complex SQL Analytics (Simulating Biopharma Analytics Pipelines)
 # Query 1: Total Spend by Category & Direct vs Indirect
 cursor.execute('''
 SELECT 
